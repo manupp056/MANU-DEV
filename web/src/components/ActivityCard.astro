@@ -15,7 +15,7 @@ const { id, data } = entry;
 		<>
 			{data.archivos.length > 0 ? (
 				<ul>{data.archivos.map((file) => (
-					<li><a href={`${base}/entregables/${file.split('/').map(encodeURIComponent).join('/')}`}>{file.split('/').at(-1)}</a></li>
+					<li><a href={`https://github.com/manupp056/MANU-DEV/blob/main/${file.split('/').map(encodeURIComponent).join('/')}`}>{file.split('/').at(-1)}</a></li>
 				))}</ul>
 			) : <p class="manu-activity__note">Original conservado localmente; no publicado.</p>}
 		</>

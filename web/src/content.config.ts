@@ -14,6 +14,6 @@ export const collections = {
 		version_entrega: z.string().optional(),
 		archivos: z.array(z.string().refine((path) => path.split('/').every(
 			(part) => part.length > 0 && !part.startsWith('.') && !/[:\\]/.test(part),
-		), 'Usa una ruta relativa a web/public/entregables/')).default([]),
+		), 'Usa una ruta relativa desde la raíz del repositorio.')).default([]),
 	}) }) }),
 };

@@ -1,0 +1,38 @@
+Revisión del borrador del tablón
+
+1. TP-101: horas
+   Ficha: fila TP-101, columna horas
+   La ficha dice: 40
+   Resultado: Coincide
+
+2. TP-101: fecha de inicio y días
+   Ficha: fila TP-101, columnas fecha_inicio y dias
+   La ficha dice: 2026-11-09; L a J
+   Resultado: Contradice. La fecha coincide, pero
+   es de lunes a jueves, no de lunes a viernes.
+
+3. TP-205: requisitos
+   Ficha: fila TP-205, columna requisitos
+   La ficha dice: Haber completado el TP-101 o
+   superar una prueba de nivel
+   Resultado: Contradice. Sí tiene requisitos.
+
+4. TP-310: horario
+   Ficha: fila TP-310, columna horario
+   La ficha dice: 16:00-18:00
+   Resultado: Coincide
+
+5. Todos los cursos: título oficial
+   Ficha: nota del final
+   La ficha dice: Certificado de aprovechamiento
+   (no es titulación oficial)
+   Resultado: Contradice
+
+6. Todos los cursos: grabaciones
+   Ficha: ninguna columna ni la nota
+   La ficha dice: nada sobre este tema
+   Resultado: No consta
+
+Resumen: 2 coinciden, 3 contradicen, 1 no consta.
+¿Se puede publicar tal cual?: No. Tres datos son
+falsos y uno no está respaldado por la ficha.

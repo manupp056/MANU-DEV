@@ -1,0 +1,8 @@
+Ctrl+L, escribe NVDA descargar, Intro. El dominio oficial es nvaccess.org. En su página de descarga, Ctrl+L y Ctrl+C.
+Windows, bloc, Intro; Ctrl+V, Intro y la segunda línea.
+Ctrl+S y la ruta completa en el nombre.
+Ctrl+T por cada pestaña, Ctrl+2, Ctrl+W.
+Ctrl+F, escribe Ctrl y pulsa Intro dos veces más.
+Ctrl++ hasta 150 % y Ctrl+0.
+Windows+E, Alt+D, ruta de entregas, flechas hasta el archivo, F2, Ctrl+← hasta v01, cambia a v02 y pulsa Intro dos veces.
+Alt+F4 en cada ventana.

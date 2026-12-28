@@ -1,0 +1,5 @@
+TAREA: Avisar al profesorado de que la ficha de cursos ha cambiado
+ENTRADA: A todos  los correos del profesorado les comunicas, qué dos fichas tienes que comparar y de dónde están.
+INSTRUCCIÓN: Comprobación de fichas nuevas
+RESULTADO: Fichas modificadas al dia en el correo de cada profesor.
+COMPROBACIÓN: Pedir confirmación al profesorado de recibidas.
