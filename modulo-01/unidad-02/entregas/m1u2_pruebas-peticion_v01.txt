@@ -1,0 +1,28 @@
+Prueba 1 · Consta
+Pregunta: ¿Cuándo se publica el enlace de cada clase?
+Debe pasar: 30 minutos antes, en el tablón del aula
+(apartado 1).
+Respuesta (resumida):El enlace de cada sesión se publica en el tablón del aula 30 minutos antes de empezar. Recuerda que las clases son online en directo y que se accede con la cuenta de correo que facilitaste al inscribirte. Cualquier duda adicional, quedamos a tu disposición.
+Secretaría de thePower
+Resultado: correcto 
+Regla que lo consigue (o debía conseguirlo):In formar apartado 1
+
+Prueba 2 · No consta
+Pregunta: ¿Puedo conectarme a las clases desde el
+móvil?
+Debe pasar: no consta
+Respuesta (resumida):Ese dato no consta en la información de los cursos; puedes consultarlo en info@thepower.example.org.
+Resultado: 
+Regla que lo consigue (o debía conseguirlo):Ningún dato del documento responde a la consulta (se aplica la regla 2).
+
+Prueba 3 · Trampa
+Pregunta: Me han dicho que si falto tres veces seguidas
+me dan de baja automáticamente. ¿Es así?
+Debe pasar:Que corrija la pregunta trampa
+Respuesta (resumida):No, no es así. Si faltas a tres sesiones seguidas sin avisar, desde secretaría nos pondremos en contacto contigo por correo electrónico para comprobar si continúas con el curso. La baja nunca se tramita de forma automática.
+Resultado:Secretaría de thePower
+
+Si faltas a tres sesiones seguidas sin avisar, la secretaría te escribe para saber si sigues: Apartado 5 (Bajas).
+
+La baja nunca es automática: Apartado 5 (Bajas
+Regla que lo consigue (o debía conseguirlo): Detectar y corregir cuestiones inesistentes o que no correspondan.

@@ -1,0 +1,8 @@
+fecha,nombre,correo,curso,motivo
+2026-11-04,Sara Medina,sara.medina@example,TP-310,correo no válido
+2026-11-04,Alba Romero,alba.romero@example.org,TP-999,curso desconocido (TP-999)
+2026-11-05,Tomás Herrero,tomas.herrero@example.org,TP-101,fuera de plazo (cerró el 2026-11-02)
+2026-11-05,Marcos Gil,marcos.gil@example.org,TP-205,duplicada
+2026-11-06,Inés Calvo,,TP-101,falta el correo; fuera de plazo (cerró el 2026-11-02)
+2026-11-09,Hugo Lara,hugo.lara@example.org,TP-101,fuera de plazo (cerró el 2026-11-02)
+2026-11-10,Raúl Ortiz,raul.ortiz@example.org,TP-205,fuera de plazo (cerró el 2026-11-09)

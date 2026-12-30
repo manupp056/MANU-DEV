@@ -1,0 +1,7 @@
+﻿id,nombre,correo,curso,mensaje,categoria,estado,fecha,createdAt,updatedAt
+1,Teresa Llorente,teresa.llorente@example.org,TP-205,¿A qué hora son las clases de Python? Salgo de trabajar a las 15:00.,horario,clasificada,2026-11-20,2026-11-20T17:40:40.036Z,2026-11-20T17:40:40.036Z
+2,Iván Moreno,ivan.moreno@example.org,TP-101,He encontrado trabajo y quiero darme de baja del curso de ofimática. ¿Tengo que pagar algo o rellenar algún papel?,revisión humana,pendiente de revisión,2026-11-20,2026-11-20T17:42:48.400Z,2026-11-20T17:42:48.400Z
+3,Rocío Benítez,rocio.benitez@example.org,TP-205,Me apunté al de Python porque era por la mañana y ahora veo que lo habéis pasado a la tarde sin avisar. Trabajo por las tardes. Me parece una falta de respeto y quiero una solución.,revisión humana,pendiente de revisión,2026-11-20,2026-11-20T17:48:03.602Z,2026-11-20T17:48:03.602Z
+4,Óscar Prieto,oscar.prieto@example.org,TP-205,¿Dais alguna ayuda para comprar un ordenador o pagar la conexión a internet?,requisitos,clasificada,2026-11-20,2026-11-20T17:53:25.353Z,2026-11-20T17:53:25.353Z
+5,Marta Gil,marta.gil@example.org,sin indicar,"Hola, soy Marta Gil, . Tengo una discapacidad auditiva  del 45 % y querría saber si las clases en directo tienen subtítulos.",revisión humana,pendiente de revisión,2026-11-20,2026-11-20T17:55:39.265Z,2026-11-20T17:55:39.265Z
+6,Diego Sanz,diego.sanz@example.org,TP-310,¿Cuándo termina el curso de IA y hasta cuándo me puedo apuntar?,horario,clasificada,2026-11-20,2026-11-20T17:57:15.127Z,2026-11-20T17:57:15.127Z

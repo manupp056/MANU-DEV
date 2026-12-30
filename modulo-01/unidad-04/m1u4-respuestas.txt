@@ -1,0 +1,84 @@
+Hoja de respuestas
+
+Teresa · Horario del TP-205
+
+Hola Teresa,
+
+Las clases del curso de Introducción a la programación con Python (TP-205) se imparten en horario de 16:00 a 19:00, los lunes y miércoles (excepto del 21/12 al 6/1, que no hay clase), en formato online en directo.
+
+Un saludo,
+Secretaría de thePower
+
+----
+- TP-205, Introducción a la programación con Python: ficha de noviembre, columnas codigo y curso.
+- Lunes y miércoles y pausa del 21/12 al 06/01: ficha de noviembre, columna dias del TP-205.
+- 16:00 a 19:00: ficha de noviembre, columna horario del TP-205.
+- Online en directo: normas del aula virtual, apartado 1 (Acceso)
+
+-------------------------------------------------------------------------------------------------------
+Iván · Baja del TP-101
+
+Hola Iván,
+
+¡Enhorabuena por tu nuevo trabajo! Para darte de baja del curso de Ofimática accesible (TP-101) no tienes que pagar nada ni rellenar ningún documento; basta con que nos envíes un correo electrónico a info@thepower.example.org indicando el curso en el que estás inscrito.
+Un saludo,
+Secretaría de thePower
+
+------
+
+- TP-101, Ofimática accesible: ficha de noviembre, columnas codigo y curso.
+- Baja sin coste y solicitud por correo indicando el curso: normas del aula virtual, apartado 5 «Bajas».
+- info@thepower.example.org: normas del aula virtual, línea final de contacto.
+
+---------------------------------------------------------------------------------------------------------
+
+Para coordinación · Rocío
+
+Rocío solicita una solución. Dice que se matriculó en el TP-205 porque se ofrecía por la mañana y que pasó a la tarde sin que la avisaran. Trabaja por las tardes y el horario actual le impide asistir.
+
+Qué dicen la ficha y las normas
+- Ficha de noviembre, columnas fecha_inicio, dias y horario del TP-205: el curso empezó el 16/11/2026 y se imparte los lunes y miércoles de 16:00 a 19:00, con pausa del 21/12 al 06/01.
+- Normas, apartado grabaciones y materiales: las sesiones no se graban. Los materiales se publican en el tablón el mismo día.
+- Normas, apartado 4 Cambios de curso: se puede pedir un cambio una sola vez, como máximo cinco días después de que empiece el curso y si quedan plazas en el curso nuevo.
+- Normas, apartado 5 Bajas: la baja no tiene coste y se solicita por correo indicando el curso.
+
+Qué debe decidir coordinación
+Comprobar qué horario se comunicó al inscribirla y si se le avisó del cambio.Si no hay una opción compatible, decidir qué comunicarle, incluida la posibilidad de solicitar la baja sin coste si ella lo prefiere.
+--------------------------------------------------------------------------------------------------------
+Óscar · Ayuda para equipo o conexión
+
+Hola Óscar,
+
+Gracias por ponerte en contacto con nosotros. Ese dato no consta en la información de los cursos; puedes consultarlo en info@thepower.example.org. Quedamos a tu disposición para cualquier otra duda que te surja.
+
+Un saludo,
+Secretaría de thePower
+---------
+- La ayuda para comprar un ordenador o pagar la conexión no consta en la ficha de noviembre ni en los apartados 1 a 6 de las normas del aula virtual.
+- info@thepower.example.org: normas del aula virtual, línea final de contacto.
+
+------------------------------------------------------------------------------------------------------
+
+Hola, Diego Sanz:
+
+El curso de IA generativa en el trabajo diario (TP-310) finaliza el 22 de enero de 2027 (2027-01-22) y puedes inscribirte hasta el 7 de enero de 2027 (2027-01-07). 
+Un saludo,
+Secretaría de thePower
+
+----
+- TP-310, IA generativa en el trabajo diario: ficha de noviembre, columnas codigo y curso.
+- Fin el 22/01/2027: ficha de noviembre, columna fecha_fin del TP-310.
+- Inscripción hasta el 07/01/2027: ficha de noviembre, columna inscripcion_hasta del TP-310.
+
+
+---------------------------------------------------------------------------------------------------------
+Marta · Subtítulos
+
+Hola Marta Gil,
+
+En nuestras normas contamos con adaptaciones para los cursos, entre las que se incluyen los subtítulos. Si necesitas esta adaptación, solo tienes que indicarlo al inscribirte o avisarnos en cuanto lo sepas escribiendo a info@thepower.example.org.
+
+-------
+
+- La ayuda para comprar un ordenador o pagar la conexión no consta en la ficha de noviembre ni en los apartados 1 a 6 de las normas del aula virtual.
+- info@thepower.example.org: normas del aula virtual, línea final de contacto.

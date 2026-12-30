@@ -1,0 +1,15 @@
+Mensajes: 9
+revisión humana: 1
+horario: 4
+requisitos: 2
+certificado: 2
+
+horario: ¿Cuándo empieza el curso de ofimática?
+horario: ¿Hay grupo de tarde? ¿Cuánto cuesta?
+certificado: ¿Da título oficial? ¿Puedo seguirlo desde el móvil?
+requisitos: ¿Qué requisitos hay para inscribirse?
+requisitos: ¿Puedo hacer el curso de IA si no sé programar?
+horario: ¿El curso de IA es por las tardes? Trabajo por la mañana.
+horario: ¿Qué horario tiene el curso de ofimática?
+certificado: Quiero saber si al terminar me dan un certificado.
+revisión humana: No me llega el correo de confirmación de la inscripción.

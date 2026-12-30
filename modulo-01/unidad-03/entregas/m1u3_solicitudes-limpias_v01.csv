@@ -1,0 +1,14 @@
+id,fecha,nombre,correo,curso,mensaje,categoria,estado
+1,2026-10-19,Irene Soto,irene.soto@example.org,TP-101,¿Cuándo empieza el curso de ofimática?,requisitos,nueva
+2,2026-10-20,Marcos Gil,marcos.gil@example.org,TP-205,¿Hay grupo de tarde? ¿Cuánto cuesta?,requisitos,nueva
+3,2026-10-20,Carmen Ruiz,carmen.ruiz@example.org,TP-310,¿Da título oficial? ¿Puedo seguirlo desde el móvil?,certificado,nueva
+4,2026-10-21,Daniel Prieto,daniel.prieto@example.org,TP-205,¿Qué requisitos hay para inscribirse?,requisitos,nueva
+5,2026-10-21,Sara Medina,sara.medina@example.org,sin indicar,¿Puedo hacer el curso de IA si no sé programar?,requisitos,nueva
+6,2026-10-22,Alba Romero,alba.romero@example.org,TP-310,¿El curso de IA es por las tardes? Trabajo por la mañana.,horario,nueva
+7,2026-10-23,Tomás Herrero,tomas.herrero@example.org,TP-101,¿Qué horario tiene el curso de ofimática?,horario,nueva
+8,2026-10-26,Inés Calvo,sin indicar,TP-101,Quiero saber si al terminar me dan un certificado.,certificado,pendiente de revisión
+9,2026-10-26,Jorge Vidal,jorge.vidal@example.org,TP-205,No me llega el correo de confirmación de la inscripción.,revisión humana,nueva
+10,2026-10-27,Elena Navas,elena.navas@example.org,TP-310,¿Cuántas horas son en total?,horario,nueva
+11,2026-10-28,Hugo Lara,hugo.lara@example.org,TP-101,Necesito adaptar los materiales porque uso lector de pantalla. ¿Con quién hablo?,revisión humana,nueva
+12,2026-10-29,Ana Beltrán,ana.beltran@example.org,TP-205,¿Qué hay que saber antes de empezar el de Python?,requisitos,nueva
+13,2026-10-30,Raúl Ortiz,raul.ortiz@example.org,sin indicar,Me apunté el año pasado y quiero el diploma del curso que hice.,certificado,nueva

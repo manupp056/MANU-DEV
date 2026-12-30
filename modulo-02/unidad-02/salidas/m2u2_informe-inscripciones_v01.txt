@@ -1,0 +1,17 @@
+Inscripciones leídas: 16
+Válidas: 9
+Rechazadas: 7
+
+Válidas por curso:
+  TP-101: 1
+  TP-205: 4
+  TP-310: 4
+
+Rechazadas:
+  Sara Medina: correo no válido
+  Alba Romero: curso desconocido (TP-999)
+  Tomás Herrero: fuera de plazo (cerró el 2026-11-02)
+  Marcos Gil: duplicada
+  Inés Calvo: falta el correo; fuera de plazo (cerró el 2026-11-02)
+  Hugo Lara: fuera de plazo (cerró el 2026-11-02)
+  Raúl Ortiz: fuera de plazo (cerró el 2026-11-09)

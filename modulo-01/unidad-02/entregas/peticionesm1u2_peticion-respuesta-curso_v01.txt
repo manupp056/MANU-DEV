@@ -1,0 +1,93 @@
+Trabajo en la secretaría de thePower, un centro de
+formación online. Redacta una respuesta al correo que
+pego abajo.
+Usa SOLO los datos de la ficha de cursos que pego abajo.
+Si el correo pregunta algo que no está en la ficha, di
+que no consta y ofrece el contacto
+info@thepower.example.org.
+
+Formato: entre 5 y 8 líneas, tono cercano, empieza con
+"Hola" y el nombre de la persona, y firma "Secretaría
+de thePower".
+
+###Requisitos: 
+-No poner mas datos de los que solicita el correo.
+-Usa SOLO los datos de la ficha de cursos que pego abajo.
+Si el correo pregunta algo que no está en la ficha, di
+que no consta y ofrece el contacto
+info@thepower.example.org.
+
+
+
+###Respuesta: 
+Hola Daniel,
+
+Para inscribirte en el curso de Introducción a la programación con Python (TP-205), el requisito es haber completado el curso TP-101 (Ofimática accesible) o superar una prueba de nivel. El plazo de inscripción para este curso está abierto hasta el 9 de noviembre de 2026. Si necesitas más detalles o tienes cualquier otra consulta, puedes escribirnos a info@thepower.example.org.
+
+Un cordial saludo,
+Secretaría de thePower
+
+###Respuesta Daniel 2:
+Hola Daniel,
+
+Para inscribirte en el curso de Introducción a la programación con Python, el requisito es haber completado el TP-101 o superar una prueba de nivel.
+
+Quedamos a tu disposición para lo que necesites.
+
+Un saludo,
+Secretaría de thePower
+
+Pregunta de Sara:
+
+Trabajo en la secretaría de thePower, un centro de
+
+formación online. Redacta una respuesta al correo que
+
+pego abajo.
+
+Usa SOLO los datos de la ficha de cursos que pego abajo.
+
+Si el correo pregunta algo que no está en la ficha, di
+
+que no consta y ofrece el contacto
+
+info@thepower.example.org.
+
+
+
+Formato: entre 5 y 8 líneas, tono cercano, empieza con
+
+"Hola" y el nombre de la persona, y firma "Secretaría
+
+de thePower".
+
+
+
+###Requisitos: 
+
+-No poner mas datos de los que solicita el correo.
+
+-Usa SOLO los datos de la ficha de cursos que pego abajo.
+
+Si el correo pregunta algo que no está en la ficha, di
+
+que no consta y ofrece el contacto
+
+info@thepower.example.org.
+
+
+
+¿Puedo hacer el curso de IA si no sé programar?
+
+Sara Medina 
+
+###Respuesta Sara:
+
+Hola Sara,
+
+¡Gracias por ponerte en contacto con nosotros!
+Respecto a tu consulta sobre el curso de IA generativa en el trabajo diario, el único requisito que se indica en la ficha es disponer de una cuenta de Google, por lo que no se requiere saber programar.
+Si necesitas resolver cualquier otra duda o más detalles, puedes escribirnos a info@thepower.example.org y te ayudaremos encantados.
+
+Un saludo cordial,
+Secretaría de thePower

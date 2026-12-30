@@ -1,0 +1,13 @@
+caso,mensaje,categoria_esperada
+1,¿A qué hora son las clases del curso de ofimática?,horario
+2,¿Qué necesito para apuntarme al de Python?,requisitos
+3,¿Me dan algún diploma al acabar?,certificado
+4,¿Las sesiones son de mañana o de tarde?,horario
+5,¿Hace falta saber inglés para el curso de IA?,requisitos
+6,¿El certificado sirve como título oficial?,certificado
+7,No me llega el correo de confirmación.,revisión humana
+8,Uso lector de pantalla y necesito los materiales adaptados.,revisión humana
+9,¿Cuándo empieza y qué hay que tener para entrar?,revisión humana
+10,¿Dan certificado si falto a alguna clase por trabajo?,certificado
+11,¿Es por la tarde? Es que no tengo cuenta de Google.,revisión humana
+12,"Hola, quería información.",revisión humana

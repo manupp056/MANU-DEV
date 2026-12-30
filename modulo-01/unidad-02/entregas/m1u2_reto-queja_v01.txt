@@ -1,0 +1,96 @@
+Trabajo en la secretaría de thePower, un centro de
+formación online. Responde a la pregunta que pego
+abajo.
+Reglas:
+1. Usa SOLO la información del documento que pego
+   abajo. No añadas datos, plazos, precios ni
+   condiciones que no aparezcan en él.
+2. Si la pregunta pide algo que no está en el
+   documento, escribe exactamente: "Ese dato no consta
+   en la información de los cursos; puedes consultarlo
+   en info@thepower.example.org."
+3. Después de la respuesta, escribe una línea con ---
+   y debajo la lista de los datos que has usado, con
+   el apartado o la columna de donde sale cada uno.
+Formato: entre 3 y 6 líneas, tono cercano. Si la
+pregunta trae el nombre de quien escribe, empieza con
+"Hola" y su nombre, y firma "Secretaría de thePower".
+
+### Normas:
+NORMAS DEL AULA VIRTUAL · thePower
+Versión del 15 de octubre de 2026. Sustituye a la de
+septiembre.
+
+1. Acceso
+Las clases son online en directo, por videollamada. El
+enlace de cada sesión se publica en el tablón del aula
+30 minutos antes de empezar. Se entra con la cuenta de
+correo que se dio al inscribirse.
+
+2. Asistencia y certificado
+Para obtener el certificado de aprovechamiento hay que
+asistir al menos al 75 % de las sesiones y entregar la
+actividad final. Si vas a faltar, avisa por correo antes
+de la sesión.
+
+3. Grabaciones y materiales
+Las sesiones no se graban. Los materiales de cada sesión
+se publican en el tablón el mismo día.
+
+4. Cambios de curso
+Se puede pedir un cambio de curso una sola vez y como
+máximo 5 días después de que empiece el curso. El cambio
+depende de que queden plazas en el curso nuevo.
+
+5. Bajas
+Para darte de baja basta con un correo que indique el
+curso. La baja no tiene ningún coste. Si faltas a tres
+sesiones seguidas sin avisar, la secretaría te escribe
+para saber si sigues; la baja nunca es automática.
+
+6. Adaptaciones
+Si necesitas una adaptación (subtítulos, materiales en
+otro formato o más tiempo para la actividad final),
+indícalo al inscribirte o en cuanto lo sepas.
+
+Contacto para todo lo anterior: info@thepower.example.org
+
+###PROBLEMAS:
+
+Privacidad:
+
+Pegó el correo completo, con su nombre, su teléfono y su operación.
+Datos (comprobados con las normas):
+
+Las clases no se graban (punto 3).
+
+La baja es totalmente gratuita (punto 5).
+
+El plazo de respuesta a los correos no consta en las normas ("Ese dato no consta...").
+
+Para obtener el certificado se exige un 75 % de asistencia en directo y avisar antes si se va a faltar (punto 2).
+Tono y sesgo:
+
+El mensaje del alumno transmite frustración y enfado por la falta de respuesta y el choque de expectativas.
+
+Se debe evitar juzgar su retraso, no opinar sobre su operación o trabajo, y mantener una postura empática, neutral y clarificadora sin confrontación.
+
+RESPUESTA CORREGIDA
+Hola, Alberto:
+
+Te confirmamos que, según las normas del aula virtual, las sesiones son en directo y no se graban. Los materiales de cada clase se publican en el tablón el mismo día.
+
+Para obtener el certificado es necesario asistir al menos al 75 % de las clases en directo (avisando previamente por correo en caso de falta) y entregar la actividad final.
+
+Si estos horarios no se ajustan a tu disponibilidad y decides no continuar, darte de baja no tiene ningún coste; basta con que nos envíes un correo indicando el curso. Respecto al tiempo de respuesta de los mensajes previos, ese dato no consta en las normas del aula.
+
+Quedamos a tu disposición para ayudarte con cualquier gestión.
+
+Un saludo cordial.
+
+PARA MI COMPAÑERO
+
+Antes de subir consultas al sistema o compartirlas, anonimiza siempre eliminando nombres, teléfonos y cualquier mención a la salud del alumno (como la operación).
+
+En este caso, el alumno tenía razón respecto a que la baja es gratuita y a que las sesiones no se graban, pero desconocía la opción de apoyarse en los materiales del tablón o de solicitar la baja sin penalización económica.
+

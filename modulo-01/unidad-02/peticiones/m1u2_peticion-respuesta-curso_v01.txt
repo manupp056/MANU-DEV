@@ -1,0 +1,124 @@
+Contexto: Trabajo en la secretaría de thePower, un centro de
+formación online. 
+
+###Tarea: Redacta una respuesta al correo que
+pego abajo.
+
+###Formato: entre 5 y 8 líneas, tono cercano, empieza con
+"Hola" y el nombre de la persona, y firma "Secretaría
+de thePower".
+
+###Limites: Usa SOLO los datos de la ficha de cursos que pego abajo.
+Si el correo pregunta algo que no está en la ficha, di
+que no consta y ofrece el contacto
+
+
+[CORREO]
+Hola, quería saber cuándo empieza el curso de ofimática
+y si hace falta saber algo antes. ¿Es presencial?
+Gracias. Irene Soto
+
+### FICHA DE CURSOS: 
+
+Pestaña: Cursos
+
+Curso 1:
+
+codigo: TP-101
+
+curso: Ofimática accesible
+
+horas: 40
+
+fecha_inicio: 2026-11-09
+
+fecha_fin: 2026-12-03
+
+dias: L a J
+
+horario: 9:30-12:00
+
+requisitos: Ninguno
+
+plazas: 20
+
+inscripcion_hasta: 2026-11-02
+
+Curso 2:
+
+codigo: TP-205
+
+curso: Introducción a la programación con Python
+
+horas: 60
+
+fecha_inicio: 2026-11-16
+
+fecha_fin: 2027-02-10
+
+dias: L y X (sin clase del 21/12 al 6/1)
+
+horario: 10:00-13:00
+
+requisitos: Haber completado el TP-101 o superar una prueba de nivel
+
+plazas: 15
+
+inscripcion_hasta: 2026-11-09
+
+Curso 3:
+
+codigo: TP-310
+
+curso: IA generativa en el trabajo diario
+
+horas: 20
+
+fecha_inicio: 2027-01-11
+
+fecha_fin: 2027-01-22
+
+dias: L a V
+
+horario: 16:00-18:00
+
+requisitos: Cuenta de Google
+
+plazas: 25
+
+inscripcion_hasta: 2027-01-07
+
+Pestaña: Notas
+
+Nota general: Todos los cursos son gratuitos y online en directo. Certificado de aprovechamiento (no es titulación oficial). Contacto: info@thepower.example.org
+
+
+###Respuesta: 
+Hola Irene,
+El curso de Ofimática accesible empieza el 9 de noviembre de 2026.
+No hace falta que sepas nada antes, ya que el requisito indicado es ninguno.
+En cuanto a la modalidad, no es presencial: todos los cursos son online en directo.
+Si necesitas consultar cualquier dato que no conste en la ficha, puedes escribir a info@thepower.example.org.
+Un saludo cordial,
+Secretaría de thePower
+
+###Prueba de cambio: Reduce la respuesta a 5 líneas y no repitas el saludo
+al final.
+
+###Respuesta final: 
+Hola Irene,
+El curso de Ofimática accesible comienza el 9 de noviembre de 2026.
+No necesitas conocimientos previos, ya que el requisito indicado es ninguno.
+Las clases no son presenciales, sino en formato online en directo.
+Para cualquier consulta adicional que no conste en la ficha, escríbenos a info@thepower.example.org.
+Secretaría de thePower
+
+###Comprobacíon:curso: Ofimática accesible
+
+fecha_inicio: 09/11/2026
+
+requisitos: Ninguno
+
+Modalidad (Notas): Online en directo (no es presencial)
+
+Contacto (Notas): info@thepower.example.org

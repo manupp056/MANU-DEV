@@ -1,0 +1,40 @@
+TABLA solicitudes (+ › New data table)
+  Seis columnas de tipo string, en este orden:
+  nombre, correo, curso, mensaje, categoria, estado
+FLUJO m1u3 · Recoger solicitudes
+1. Nodo On form submission (el formulario)
+   Form Title: Solicitud de información
+   Form Description: Secretaría de thePower ·
+     cursos online
+   Campos (Form Elements), con Label y Element Type:
+   - Nombre: Text Input, Required Field activado
+   - Correo: Email, Required Field activado
+   - Curso: Dropdown con TP-101, TP-205, TP-310 y
+     sin indicar; no obligatorio
+   - Mensaje: Textarea, Required Field activado
+   Options › Button Label: Enviar
+2. Nodo Edit Fields (Set), llamado Preparar datos
+   Cinco campos de tipo String:
+   nombre (arrastra Nombre), correo (arrastra
+   Correo), curso (arrastra Curso), mensaje
+   (arrastra Mensaje), estado (escribe nueva)
+3. Nodo Data table, acción Insert row, llamado
+   Guardar en la tabla
+   Data table: solicitudes
+   Mapping Column Mode: Map Automatically
+FLUJO m1u3 · Clasificar con reglas
+Es una copia (Duplicate) de m1u3 · Recoger
+solicitudes. Entre Preparar datos y Guardar en la
+tabla lleva un nodo Switch:
+Nodo Switch, modo Rules, llamado Clasificar por
+palabras. Tres reglas (Routing Rules), en este orden.
+En cada una: value1 {{ $json.mensaje }},
+String › matches regex y, en value2, las palabras
+separadas por | (sin espacios):
+- horario: hora|cuándo|tarde|mañana
+- requisitos: requisito|necesito|saber
+- certificado: certificado|diploma|título
+Cada regla con Rename Output y, en Output Name, el
+nombre de su categoría. Options: Fallback Output ›
+Extra Output; Ignore Case activado; Rename
+Fallback Output: otros.

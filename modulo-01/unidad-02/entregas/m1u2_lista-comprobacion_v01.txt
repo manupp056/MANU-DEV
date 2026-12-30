@@ -1,0 +1,67 @@
+ANTES DE PEDIR (Calidad de la entrada y privacidad)
+[ ] ¿He quitado nombres, teléfonos, correos y datos de salud que no hacen falta para la tarea?
+
+[ ] ¿He definido el rol, el público objetivo y el formato exacto de salida? (Ejemplo: "Actúa como coordinador docente, dirigiéndote a familias, en 3 párrafos breves").
+
+[ ] ¿He adjuntado el contexto de referencia o restringido la respuesta? (Ejemplo: "Responde únicamente usando la información del documento adjunto sin inventar detalles adicionales").
+
+AL REVISAR (Verificación y fiabilidad)
+[ ] ¿Cada dato está en el documento más reciente (la ficha de cursos o las normas del aula)?
+
+[ ] ¿He verificado manualmente fechas, cifras, enlaces y normativas citadas? (Las IAs suelen generar números o enlaces creíbles pero inexistentes).
+
+[ ] ¿Hay afirmaciones categóricas o "alucinaciones" no comprobables? (Confirmar que la IA no haya asumido o extrapolado hechos que nadie confirmó).
+
+ANTES DE ENVIAR O PUBLICAR (Edición, limpieza y tono)
+[ ] ¿He quitado la lista de fuentes que Gemini pone debajo de la respuesta o meta-menciones? (Ejemplo: "Como modelo de lenguaje...", "Aquí tienes el borrador...", "Espero que te sirva").
+
+[ ] ¿He eliminado "muletillas de IA" y naturalizado el estilo? (Revisar palabras sobreutilizadas como "crucial", "fundamental", "un tapiz de...", "adentrarse", o estructuras repetitivas).
+
+[ ] ¿El tono y las directrices reflejan la voz de la institución o del autor? (Asegurar que cumple la política de comunicación interna y que suena profesional y cercano).
+
+
+
+Comprobación del anuncio pasado por la Plantilla de control de calidad que he generado: 
+
+###Anucio:
+¿Quieres aprender a programar? En el curso
+Introducción a la programación con Python (TP-205)
+crearás tus primeros programas paso a paso, empezando
+desde cero. Empieza el 16 de noviembre de 2026, los
+lunes y miércoles de 10:00 a 13:00. Es gratuito y
+online en directo. ¡Te esperamos!
+
+###Respuesta:
+
+Fase 1: Antes de Pedir (Entrada y Privacidad)
+[x] Privacidad y datos sensibles: Cumple. No contiene nombres de personas, teléfonos, correos ni datos de salud.
+
+[x] Definición de contexto: Cumple. El mensaje tiene un formato claro de anuncio breve/convocatoria orientado a captar alumnos principiantes.
+
+[ ] Restricción de fuentes: Pendiente de verificar internamente. Requiere confirmar si el texto se redactó ciñéndose a la ficha oficial del curso.
+
+Fase 2: Al Revisar (Precisión y Fiabilidad)
+[ ] Fuente autorizada: Requiere cotejar con la ficha oficial:
+
+Código de curso: TP-205
+
+Nombre: Introducción a la programación con Python
+
+Modalidad: Gratuito y online en directo
+
+[ ] Datos críticos: Requiere comprobar en calendario/documento oficial:
+
+Fecha de inicio: 16 de noviembre de 2026 (cae en lunes, coincide con los días indicados).
+
+Horario: Lunes y miércoles de 10:00 a 13:00.
+
+[x] Cero alucinaciones: Cumple a nivel de redacción. No hace promesas desmedidas ni añade supuestos extravagantes fuera de lo esperable para un curso introductorio.
+
+Fase 3: Antes de Enviar o Publicar (Limpieza y Estilo)
+[x] Limpieza de meta-menciones: Cumple. No hay frases del tipo "Aquí tienes el texto:", "Como modelo de lenguaje...", ni notas de fuentes automáticas.
+
+[x] Naturalización del lenguaje: Cumple. Estilo directo, sin palabras pomposas ni giros artificiales de IA (crucial, fundamental, un tapiz de...).
+
+[x] Voz y tono: Cumple. Tono cercano, claro y adecuado para un anuncio promocional formativo.
+
+

@@ -1,0 +1,234 @@
+{
+  "name": "m1u3 · Recoger solicitudes",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Solicitud de información",
+        "formDescription": "Secretaría de thePower · cursos online",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Nombre",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Correo",
+              "fieldType": "email",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Curso",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "TP-101"
+                  },
+                  {
+                    "option": "TP-205"
+                  },
+                  {
+                    "option": "TP-310"
+                  },
+                  {
+                    "option": "sin indicar"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Mensaje",
+              "fieldType": "textarea",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {
+          "buttonLabel": "Enviar"
+        }
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.6,
+      "position": [
+        -352,
+        -16
+      ],
+      "id": "c0f9e3ee-9ded-431f-b6a4-3a0eb6fb5d33",
+      "name": "On form submission",
+      "webhookId": "7784f77d-3200-4a21-8fa0-421266f44e88"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "14347b35-7010-4035-b869-1da2e766e7f0",
+              "name": "nombre",
+              "value": "={{ $json.Nombre }}",
+              "type": "string"
+            },
+            {
+              "id": "789922b1-7e3c-4bcc-a0d9-3dce2aabdad6",
+              "name": "correo",
+              "value": "={{ $json.Correo }}",
+              "type": "string"
+            },
+            {
+              "id": "82f1a47a-5024-4623-b5e5-947c8c5fdc34",
+              "name": "curso",
+              "value": "={{ $json.Curso }}",
+              "type": "string"
+            },
+            {
+              "id": "faf5dd88-e124-4ecb-9d2f-679257730b2e",
+              "name": "mensaje",
+              "value": "={{ $json.Mensaje }}",
+              "type": "string"
+            },
+            {
+              "id": "4f896cc4-11fc-4153-8677-24b5a986e3fe",
+              "name": "estado",
+              "value": "nueva",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        -128,
+        -16
+      ],
+      "id": "09700573-763f-421d-9f9e-fd74592517b9",
+      "name": "Preparar datos"
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "value": "SmsV7tl6BMfSDjHS",
+          "mode": "list",
+          "cachedResultName": "solicitudes",
+          "cachedResultUrl": "/projects/UGLCzyOLVA01ILaq/datatables/SmsV7tl6BMfSDjHS"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "nombre",
+              "displayName": "nombre",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "correo",
+              "displayName": "correo",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "curso",
+              "displayName": "curso",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "mensaje",
+              "displayName": "mensaje",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "categoria",
+              "displayName": "categoria",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "estado",
+              "displayName": "estado",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        96,
+        -16
+      ],
+      "id": "8a6f6c96-b187-41c9-9fc7-11822159caf8",
+      "name": "Guardar en la tabla"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "On form submission": {
+      "main": [
+        [
+          {
+            "node": "preparar-datos",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "preparar-datos": {
+      "main": [
+        [
+          {
+            "node": "preparar-datos1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "bfd35ba7-4564-4ccd-9326-c47bc46bb09c",
+  "meta": {
+    "instanceId": "a72dcd6b41a1b31f9944b4cb2b5d6f23d80e6ce7a9bbb73a3a1e5091adc10863"
+  },
+  "nodeGroups": [],
+  "id": "m7YxpOjdYpi3F8GS",
+  "tags": []
+}

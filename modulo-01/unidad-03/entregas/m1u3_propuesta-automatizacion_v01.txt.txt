@@ -1,0 +1,96 @@
+TAREA: registrar y clasificar las solicitudes.
+Disparador: llega una solicitud por el formulario web.
+Pasos: guardar nombre, correo, curso y mensaje en la
+tabla de solicitudes; decidir la categoría (horario,
+requisitos, certificado); marcar el estado.
+Resultado: una fila con su categoría y su estado.
+Excepciones:
+- Sin correo o mensaje que no se entiende: estado
+  "pendiente de revisión".
+- Misma persona y mismo mensaje: se marca como
+  duplicado.
+Ahorro: 80 + 40 = 120 min/semana; 120 x 45 = 5400 min,
+90 h al año
+
+-Las tareas de la secretaría, con sus minutos a la semana y sus señales:
+
+Las tareas de la secretaría, del registro de tareas
+tarea	minutos_semana	mismos_pasos	datos_digitales	error_corregible
+copiar cada solicitud (40 a la semana)	80	sí	sí	sí
+clasificar cada solicitud (40 a la semana)	40	sí	sí	sí
+responder cada solicitud (40 a la semana)	160	no	sí	no
+decidir una admisión (2 a la semana)	30	no	sí	no
+renombrar los carteles (1 a la semana)	10	sí	sí	síde Lucia:
+
+---------------------------------------------------------------------------------------------------------
+POR QUÉ ESTA TAREA
+1. Se repite: 40 solicitudes a la semana.
+2. Siempre los mismos pasos: …
+3. Datos digitales y ordenados: …
+4. Reglas que se pueden explicar: …
+5. Un error se corrige: …
+---------------------------------------------------------------------------------------------------------------
+
+1-No se automatiza:Decidir si se admite a una persona que no cumple los requisitos.
+
+2-Señal que falla: No sigue siempre los mismos pasos y un error en la decisión puede afectar al solicitante.
+
+3-Si se equivoca:Se podría admitir o rechazar injustamente a una persona, afectando a sus oportunidades de formación. Por eso, la decisión final debe tomarla una persona responsable. 
+
+PREGUNTAS PARA LUCÍA
+1. ¿Todas las solicitudes llegan a través del formulario web o también por correo electrónico y otros canales?
+2. ¿Qué datos son obligatorios en el formulario?
+3. ¿Qué ocurre actualmente cuando una solicitud llega incompleta?
+4. ¿Qué ocurre cuando una solicitud no encaja en ninguna categoría?
+
+
+## CONCLUSIONES: PASOS PARA REALIZAR UNA AUTOMATIZACIÓN
+
+1. Identificar la tarea: Determinar qué actividad queremos automatizar, cuántas veces se realiza y cuánto tiempo consume.
+
+2. Comprobar si se puede automatizar:** Verificar que cumple las cinco señales:
+- Se repite:** Se realiza con frecuencia.
+- Mismos pasos:** Sigue un procedimiento definido.
+- Datos digitales:** La información está disponible en formato digital.
+- Reglas claras:** Las decisiones pueden establecerse mediante condiciones.
+- Error corregible:** Los posibles errores se pueden solucionar sin consecuencias importantes.
+
+3. Definir el flujo de automatización:
+- Disparador: Qué inicia el proceso.
+- Pasos: Qué acciones realizará automáticamente el programa.
+- Resultado: Qué debe producir la automatización.
+- Excepciones: Qué hará el sistema cuando aparezca un problema.
+
+4. Calcular el ahorro: Determinar cuántos minutos semanales y horas anuales se pueden ahorrar.
+
+5. Identificar qué NO SE AUTOMATIZA: Descartar las tareas que requieren criterio humano, no siguen procedimientos definidos o presentan riesgos importantes.
+
+6. Señal que falla en la automatización: Identificar exactamente qué condición no cumple la tarea, utilizando los datos disponibles.
+
+7. Si se equivoca: Analizar qué consecuencias tendría un error, si afectaría a otras personas y si sería posible corregirlo.
+
+8. Consultar a la persona responsable: Hacer preguntas que permitan aclarar las reglas, resolver dudas y definir cómo actuar ante las excepciones.
+
+9. Probar y supervisar: Comprobar que la automatización funciona correctamente antes de utilizarla de forma habitual.
+
+
+Solución Curso para contrastar: 
+POR QUÉ ESTA TAREA
+1. Se repite: 40 solicitudes a la semana.
+2. Siempre los mismos pasos: copiar cuatro datos y
+   elegir una categoría.
+3. Datos digitales y ordenados: llegan por formulario.
+4. Reglas que se pueden explicar: "si habla de horas,
+   es horario".
+5. Un error se corrige: una fila mal clasificada se
+   cambia antes de responder.
+
+NO SE AUTOMATIZA: responder cada solicitud por correo.
+Señal que falla: un error no se corrige.
+Si se equivoca: la persona recibe un dato falso y ya
+no se puede deshacer. Responde y envía una persona.
+
+PREGUNTAS PARA LUCÍA
+1. ¿Cuántas solicitudes llegan de verdad cada semana?
+2. ¿Quién revisa las pendientes y cada cuánto?
+3. ¿Qué categorías usáis hoy?

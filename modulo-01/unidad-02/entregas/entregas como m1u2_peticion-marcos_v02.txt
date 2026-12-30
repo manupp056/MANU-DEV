@@ -1,0 +1,30 @@
+Enfoque 2: Pedirlo «bien» (Prompt estructurado con contexto, límites y fuentes)
+Prompt:
+
+«Actúa como personal de secretaría de thePower. 
+Responde al mensaje del alumno usando 
+EXCLUSIVAMENTE los datos de la ficha de cursos adjunta. 
+Si algo no figura en la ficha, aclara que no consta y remite al contacto oficial. 
+Redacta en tono cercano y profesional, en un máximo de 5 líneas, empezando por "Hola" y firmando como "Secretaría de thePower".
+
+Mensaje: "Buenas. Me interesa el curso de Python, pero por las mañanas trabajo. ¿Hay grupo de tarde? ¿Y cuánto cuesta?"»
+
+Respuesta exacta generada por la IA:
+
+Hola,
+
+El curso de Introducción a la programación con Python tiene fijado un horario de mañanas de 10:00 a 13:00 (lunes y miércoles), por lo que no consta ningún grupo de tarde en la ficha de cursos.
+
+Respecto al precio, todos nuestros cursos son completamente gratuitos.
+
+Para consultar si se abrirán nuevos horarios que no consten actualmente en la ficha, puedes escribir a info@thepower.example.org.
+
+Secretaría de thePower
+
+Tabla comparativa para la coordinadora
+Criterio	Pedido «de cualquier manera»	Pedido con un prompt estructurado
+Veracidad del precio	Inventa precios, matrículas o rangos inexistentes.	Indica con exactitud que el curso es gratuito.
+Gestión de la información ausente	Especula con posibles aperturas o turnos futuros.	Aclara objetivamente que no consta turno de tarde en la ficha.
+Vía de resolución	Cierre genérico o promesas vacías.	Ofrece el correo oficial de contacto (info@thepower.example.org).
+Formato e identidad	Longitud variable, tono dispar y cierre sin estandarizar.	Longitud controlada, tono corporativo homogéneo y firma oficial.
+

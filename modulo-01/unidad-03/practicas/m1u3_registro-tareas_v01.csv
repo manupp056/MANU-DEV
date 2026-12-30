@@ -1,0 +1,7 @@
+tarea,veces_semana,minutos,minutos_semana,mismos_pasos,datos_digitales,error_corregible
+Hacer practicas curso AI,3,60,180,no,sí,sí
+responder cada solicitud por correo,40,4,160,no,sí,no
+copiar cada solicitud del formulario a la hoja,40,2,80,sí,sí,sí
+clasificar cada solicitud por tema,40,1,40,sí,sí,sí
+decidir si se admite a quien no cumple los requisitos,2,15,30,no,sí,no
+renombrar los carteles de difusión con el patrón,1,10,10,sí,sí,sí

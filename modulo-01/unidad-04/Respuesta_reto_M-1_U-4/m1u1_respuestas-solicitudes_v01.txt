@@ -1,0 +1,64 @@
+Correo 1 · Irene Soto
+Curso: TP-101 · Ofimática accesible
+Preguntas:
+1. ¿Cuándo empieza?  TP-101, fecha_inicio: 2026-11-09.
+2. ¿Hace falta saber algo antes? TP-101, requisitos: Ninguno.
+3. ¿Es presencial? Todos los cursos son online en directo.
+Respuesta:
+Hola, Irene:
+El curso Ofimática accesible empieza el 9 de noviembre de 2026 y termina el 3 de diciembre.
+Las clases son de lunes a jueves, de 9:30 a 12:00.
+No se requieren conocimientos previos.
+No es presencial: se imparte online en directo.
+Es gratuito y la inscripción está abierta hasta el 2 de noviembre de 2026.
+Un saludo.
+Comprobación:
+- 9 de noviembre de 2026» → fila TP-101, columna fecha_inicio.
+- 3 de diciembre de 2026» → fila TP-101, columna fecha_fin.
+- lunes a jueves» → fila TP-101, columna días Lunes a Jueves.
+- 9:30 a 12:00 fila TP-101, columna horario.
+- No se requieren conocimientos previos» fila TP-101, columna requisitos Ninguno.
+- online en directo nota general de la ficha Todos los cursos ... online en directo.
+- gratuito nota general de la ficha Todos los cursos son gratuitos.
+- 2 de noviembre de 2026 fila TP-101, columna inscripcion_hasta.
+
+Correo 2 · Marcos Gil
+Curso: TP-205 Introducción a la programación con Python
+Preguntas:
+1. ¿Hay grupo de tarde? Fila TP-205, días y horario: lunes y miércoles de 10:00 a 13:00; no figura grupo de tarde. 
+Alternativa real de tarde: TP-310, de lunes a viernes, de 16:00 a 18:00.
+2. ¿Cuánto cuesta? Nota general: todos los cursos son gratuitos.
+Respuesta:
+Hola, Marcos:
+El curso Introducción a la programación con Python» tiene horario de mañana, los lunes y miércoles, de 10:00 a 13:00. En la ficha no figura un grupo de tarde.
+Es gratuito.
+Como alternativa de tarde, ofrecemos IA generativa en el trabajo diario, de lunes a viernes, de 16:00 a 18:00, del 11 al 22 de enero de 2027.
+Es un curso distinto, no un grupo de Python ni un curso de programación.
+Un saludo.
+Comprobación:
+- lunes y miércoles fila TP-205, columna días (Lunes y miercoles).
+- 10:00 a 13:00 fila TP-205, columna horario; no consta otro horario en la ficha.
+- gratuitonota general de la ficha Todos los cursos son gratuitos.
+- IA generativa en el trabajo diario fila TP-310, columna curso.
+- lunes a viernes fila TP-310, columna días (Lunes a Viernes).
+- 16:00 a 18:00  fila TP-310, columna horario.
+- 11 al 22 de enero de 2027 fila TP-310, columnas fecha_inicio y fecha_fin.
+- otro curso, no un grupo de Python → filas TP-205 y TP-310, columnas codigo y curso.
+
+Correo 3 · Carmen Ruiz
+Curso: TP-310  IA generativa en el trabajo diario
+Preguntas:
+1. ¿Da título oficial? certificado de aprovechamiento, no es titulación oficial.
+2. ¿Se puede seguir desde una tablet?  No consta información de dispositivos.
+Respuesta:
+Hola, Carmen:
+El curso IA generativa en el trabajo diario no ofrece una titulación oficial.
+Al finalizar, se contempla un certificado de aprovechamiento.
+Sobre la posibilidad de seguirlo desde una tablet, no consta información en la ficha; lo consultaremos con el equipo docente antes de confirmártelo.
+El requisito indicado es disponer de una cuenta de Google.
+
+Comprobación:
+- no ofrece una titulación oficial, nota general de la ficha no es una titulación oficial.
+- certificado de aprovechamiento nota general de la ficha.
+- tablet: no consta la ficha no indica dispositivos compatibles.
+- cuenta de Google → fila TP-310, columna requisitos.

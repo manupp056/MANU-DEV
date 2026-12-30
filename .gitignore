@@ -1,35 +1,25 @@
-# Dependencias, compilaciones y caches
-node_modules/
-dist/
-.astro/
-.cache/
-
-# Secretos y configuraciones personales
+# Secretos y credenciales — NUNCA subir al repositorio
 .env
 .env.*
 !.env.example
 *.pem
 *.key
-credentials*
-credenciales*
-secrets*
-secret*
-password*
-contrase*
-tokens*
+id_rsa
+id_rsa.*
 *.secret
+.git-credentials
+.netrc
 
 # Archivos locales del sistema/editor
 .DS_Store
 Thumbs.db
-.vscode/*.log
+*.log
 
-# Archivos privados: guardar en carpeta fuera del repositorio si es posible
-privado/
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archivos privados del curso (no publicar)
 private/
-
-# Entrada local sin revisión: nunca subir a GitHub
-/compartido/
-.env
-.env.*
-!.env.example
+privado/

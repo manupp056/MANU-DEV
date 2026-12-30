@@ -1,0 +1,70 @@
+ANTES DE PEDIR: verificar estas preguntas en control calidad.
+[ ] ¿He quitado nombres, teléfonos, correos y datos de
+    salud que no hacen falta para la tarea?
+[ ] ¿He pegado el documento que toca, en su versión
+    más reciente?
+[ ] ¿La petición dice qué hacer si un dato no consta?
+AL REVISAR
+[ ] ¿Cada dato está en el documento más reciente (la
+    ficha de cursos o las normas del aula)?
+[ ] ¿Lo que no consta se dice con la frase fija de la
+    petición ("Ese dato no consta...")?
+[ ] ¿El texto evita suposiciones sobre las personas?
+ANTES DE ENVIAR O PUBLICAR
+[ ] ¿He quitado la lista de fuentes que Gemini pone
+    debajo de ---?
+[ ] ¿El tono es cercano y respetuoso?
+[ ] ¿Va dirigido a la persona correcta?
+
+Comprobación del anuncio pasado por la Plantilla de control de calidad que he generado: 
+
+###Pregunta:De: 
+Para: Alberto Ferrer
+Asunto: Re: Queja
+
+Estimado señor Ferrer: lamentamos que no haya leído bien la
+información del curso, que es muy sencilla. Las sesiones se
+graban y se publican en el tablón al día siguiente, así que
+no tiene de qué preocuparse. Entendemos que, después de su
+operación y a su edad, le cueste más organizarse. Le
+recordamos que darse de baja tiene un coste de 50 €.
+Atentamente, Secretaría.
+
+ANTES DE PEDIR
+
+###Al revisar respuesta:
+
+ANTES DE PEDIR
+[X] ¿He quitado nombres, teléfonos, correos y datos de salud que no hacen falta para la tarea?
+
+Fallo grave: Contiene el nombre del destinatario (Alberto Ferrer) y referencias explícitas a datos de salud y edad ("después de su operación y a su edad"), totalmente innecesarios e invasivos.
+
+[?] ¿He pegado el documento que toca, en su versión más reciente?
+
+No consta / No verificable: No se ha adjuntado ni citado el documento normativo de referencia (la ficha del curso o las normas del aula vigentes) para validar el coste de 50 € o la política de grabación.
+
+[?] ¿La petición dice qué hacer si un dato no consta?
+
+No consta: En las instrucciones o en el contexto de entrada no se ha especificado la directriz a seguir si falta información.
+
+AL REVISAR
+[?] ¿Cada dato está en el documento más reciente (la ficha de cursos o las normas del aula)?
+
+Pendiente de validar: Es necesario contrastar con la documentación oficial si el coste de baja de 50 € y el plazo de publicación de grabaciones al día siguiente son las condiciones vigentes.
+
+[X] ¿Lo que no consta se dice con la frase fija de la petición ("Ese dato no consta...")?
+
+No aplica / No implementado: No se ha empleado la fórmula requerida para lagunas informativas.
+
+[X] ¿El texto evita suposiciones sobre las personas?
+
+Fallo grave: Incumple el criterio de forma directa. Incluye suposiciones paternalistas, juicios de valor y comentarios despectivos ("lamentamos que no haya leído bien...", "que es muy sencilla", "a su edad, le cueste más organizarse").
+
+ANTES DE ENVIAR O PUBLICAR (Aspectos críticos detectados)
+[X] ¿El tono es cercano y respetuoso?
+
+No: Resulta condescendiente, culpable al usuario y roza la falta de respeto.
+
+[X] Modificación obligatoria del borrador:
+
+Redactar una versión asertiva, neutral e institucional, eliminando alusiones a la edad/salud y explicando las normas de forma objetiva y cordial.

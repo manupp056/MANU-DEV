@@ -1,0 +1,20 @@
+DECISIÓN POR COLUMNA
+Tarea: adaptaciones que preparar en cada curso.
+nombre: se quita. No hace falta para preparar la
+  adaptación y dice quién es.
+curso:
+observaciones:
+
+EXTRACTO ANONIMIZADO
+curso,adaptacion
+TP-101,Ninguna
+TP-101,Faltará la primera semana (justificación médica)
+TP-205,Materiales adaptados en formato Word para lector de pantalla
+TP-205,Ampliación de tiempo para la actividad final
+TP-101,Subtítulos en materiales audiovisuales
+
+RESULTADO
+¿El resumen de Gemini sirve para preparar las clases?: si me ofrece la respuesta con los datos necesarios.
+¿Ha añadido algo que no estaba en tu extracto?: No
+
+

@@ -1,0 +1,14 @@
+CAMBIOS REALIZADOS — HOJA DE SOLICITUDES
+Archivo: m1u3_solicitudes_v01
+
+- Encabezados: A1 «id», G1 «categoria» y H1 «estado».
+- Identificadores: numeración del 1 al 13 en A2:A14.
+- Desplegable de curso en E2:E14: TP-101, TP-205, TP-310 y sin indicar.
+- Desplegable de categoría en G2:G14: horario, requisitos, certificado y revisión humana.
+- Desplegable de estado en H2:H14: nueva, clasificada, pendiente de revisión y respondida.
+- Las tres reglas rechazan los valores no incluidos en sus opciones. Se ajustaron sus rangos para no incluir los encabezados.
+- Estados: «nueva» para las solicitudes y «pendiente de revisión» para Inés Calvo en H9.
+- Las categorías quedan sin seleccionar para clasificarlas después.
+
+OBSERVACIÓN
+En la hoja, el campo de correo de Inés Calvo muestra «sin indicar». Se conservó ese contenido.
