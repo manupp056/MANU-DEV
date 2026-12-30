@@ -1,6 +1,12 @@
-# Módulo 1 · Unidad 2 — IA generativa
+# M1.2 — IA generativa y verificación de resultados
 
-Prácticas de peticiones (prompts) a modelos de lenguaje: anatomía de la petición, verificación de resultados, alucinaciones, fuentes autorizadas, privacidad y sesgos.
+**5 lecciones** · ✅ completada
+
+1. ✅ Qué es (y qué no es) un modelo de lenguaje
+2. ✅ Anatomía de una buena petición
+3. ✅ Alucinaciones: cazar el dato inventado
+4. ✅ Responder solo con la fuente autorizada
+5. ✅ Privacidad, sesgos y lista de comprobación
 
 ## Peticiones
 

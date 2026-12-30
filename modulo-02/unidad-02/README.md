@@ -1,8 +1,13 @@
-# Módulo 2 · Unidad 2 — VS Code y programación asistida
+# M2.2 — VS Code y programación asistida por IA
 
-Uso de VS Code y GitHub Copilot para programar con asistencia de IA.
+**6 lecciones** · 🚧 en curso (L3)
 
-> **En curso:** Lección 3 — *GitHub Copilot: completar y explicar*
+1. ✅ VS Code a fondo: atajos y paleta de comandos
+2. ✅ El depurador: paso a paso
+3. ✅ GitHub Copilot: completar y explicar
+4. ⬜ Leer código ajeno, incluido el que genera la IA
+5. ⬜ Pedir, revisar, rechazar
+6. ⬜ Refactorizar sin perder el control
 
 ## Scripts
 

@@ -8,6 +8,16 @@ El contenido se organiza por módulos y unidades, siguiendo la misma estructura 
 
 > **Actual:** Módulo 2 · Unidad 2 · Lección 3 — *GitHub Copilot: completar y explicar*
 
+## Índice del curso
+
+| Módulo | Descripción | Unidades |
+|---|---|---|
+| [Módulo 1](modulo-01/) | Alfabetización digital, IA generativa, productividad y taller integrado | M1.1 – M1.6 |
+| [Módulo 2 — Programación asistida por IA](modulo-02/) | Python, VS Code/Copilot, APIs, pruebas y miniaplicación | M2.1 – M2.8 |
+| [Módulo 3 — Desarrollo de sistemas IA](modulo-03/) | Fundamentos de IA, modelos, prompt engineering, APIs | M3.1 – M3.8 |
+| [Módulo 4 — IA avanzada y productos](modulo-04/) | RAG, agentes, multimodal, MLOps | M4.1 – M4.9 |
+| [Módulo 5 — Proyecto final](modulo-05/) | Sistema completo y defensa técnica | M5.1 – M5.6 |
+
 ## Estructura
 
 ```
@@ -35,13 +45,3 @@ Dentro de cada unidad, las entregas se guardan en subcarpetas según su tipo:
 
 Los archivos siguen la convención del curso: `[contexto]_[descripcion]_[vNN].ext`
 (ej.: `m1u1_busquedas_v01.txt`, `m2u1_l02_variables.ipynb`).
-
-## Índice
-
-| Módulo | Contenido | Estado |
-|---|---|---|
-| [Módulo 1](modulo-01/) | Alfabetización digital, IA generativa, productividad, taller integrado | ✅ Entregas subidas |
-| [Módulo 2](modulo-02/) | Python básico, VS Code y programación asistida | 🚧 En curso |
-| Módulo 3 | *(pendiente)* | — |
-| Módulo 4 | *(pendiente)* | — |
-| Módulo 5 | *(pendiente)* | — |

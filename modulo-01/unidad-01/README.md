@@ -1,6 +1,11 @@
-# Módulo 1 · Unidad 1 — Alfabetización digital avanzada
+# M1.1 — Alfabetización digital avanzada
 
-Actividades sobre gestión de archivos, cuentas y búsqueda con criterio, aplicadas al caso de la secretaría del centro.
+**4 lecciones** · ✅ completada
+
+1. ✅ Tu puesto, a tu medida
+2. ✅ Archivos que se encuentran solos
+3. ✅ Cuentas, contraseñas y nube
+4. ✅ Buscar con criterio, pensar en tareas
 
 ## Entregas
 

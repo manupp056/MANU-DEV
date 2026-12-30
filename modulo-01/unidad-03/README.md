@@ -1,6 +1,12 @@
-# Módulo 1 · Unidad 3 — Productividad con IA (n8n)
+# M1.3 — Productividad y automatización básica
 
-Automatización de tareas repetitivas de la secretaría con n8n: clasificar solicitudes, aplicar reglas y usar IA.
+**5 lecciones** · ✅ completada
+
+1. ✅ Detectar lo que se repite
+2. ✅ La hoja de cálculo como base de datos
+3. ✅ Primer flujo en n8n: disparador, nodos y datos
+4. ✅ Clasificar solicitudes con reglas
+5. ✅ Clasificación con IA y revisión humana
 
 ## Entregas
 

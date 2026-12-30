@@ -1,6 +1,9 @@
-# Módulo 1 · Unidad 4 — Taller integrado
+# M1.4 — Taller integrado y evaluación
 
-Reto integrador: automatizar el flujo de la secretaría de principio a fin.
+**2 lecciones** · ✅ completada
+
+1. ✅ Taller integrado: la secretaría de principio a fin
+2. ✅ Demuestra lo que sabes *(entrega)*
 
 ## Entregas
 
