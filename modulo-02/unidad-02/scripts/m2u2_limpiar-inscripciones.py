@@ -3,10 +3,12 @@ import csv
 from datetime import datetime
 from pathlib import Path
 
+# Las rutas parten de la ubicación del script, no del directorio desde el que se ejecuta.
 BASE = Path(__file__).resolve().parent.parent
 DATOS = BASE / "datos"
 SALIDAS = BASE / "salidas"
 
+# Convierte distintas formas de escribir un curso en su código oficial.
 EQUIVALENCIAS = {
     "PYTHON": "TP-205",
     "TP205": "TP-205",
@@ -23,6 +25,7 @@ PARTICULAS_NOMBRE = {"de", "del", "la", "las", "los", "y"}
 
 def normalizar_nombre(nombre):
     """Quita espacios sobrantes y pone mayúscula inicial a cada palabra."""
+    # Las partículas del nombre permanecen en minúscula después de la primera palabra.
     palabras = nombre.split()
     return " ".join(
         p.lower() if i > 0 and p.lower() in PARTICULAS_NOMBRE else p.title()
@@ -37,6 +40,7 @@ def normalizar_correo(correo):
 
 def correo_valido(correo):
     """True si el correo tiene formato básico válido (local@dominio.tld) sin espacios."""
+    # Se comprueba el formato básico, no si el buzón existe realmente.
     if not correo or any(c.isspace() for c in correo) or correo.count("@") != 1:
         return False
     local, dominio = correo.split("@")
@@ -60,6 +64,7 @@ def normalizar_curso(texto):
 def parsear_fecha(texto):
     """Convierte AAAA-MM-DD o DD/MM/AAAA en un objeto date; si no es válida, devuelve None."""
     texto = texto.strip()
+    # Se aceptan dos formatos de entrada y se convierten al mismo tipo interno.
     for formato in ("%Y-%m-%d", "%d/%m/%Y"):
         try:
             return datetime.strptime(texto, formato).date()
@@ -82,6 +87,7 @@ def leer_csv(ruta):
 
 def limpiar_inscripcion(fila, plazos):
     """Devuelve la inscripción normalizada y la lista de motivos de rechazo."""
+    # Primero se normalizan los datos para validar y exportar un formato común.
     fecha_obj = parsear_fecha(fila["fecha"])
     limpia = {
         "fecha": fecha_obj.isoformat() if fecha_obj else fila["fecha"].strip(),
@@ -90,6 +96,7 @@ def limpiar_inscripcion(fila, plazos):
         "curso": normalizar_curso(fila["curso"]),
     }
     motivos = []
+    # Se acumulan todos los errores de la fila, en lugar de detenerse en el primero.
     if not limpia["nombre"]:
         motivos.append("falta el nombre")
     if not limpia["correo"]:
@@ -112,10 +119,12 @@ def limpiar_inscripcion(fila, plazos):
 
 def procesar(filas, plazos):
     """Separa las filas en válidas y rechazadas; detecta duplicados por correo y curso."""
+    # 'vistas' guarda las combinaciones ya aceptadas para detectar duplicados.
     validas, rechazadas, vistas = [], [], set()
     for fila in filas:
         limpia, motivos = limpiar_inscripcion(fila, plazos)
         clave = (limpia["correo"], limpia["curso"])
+        # Solo se considera duplicada una inscripción que por lo demás era válida.
         if not motivos and clave in vistas:
             motivos.append("duplicada")
         if motivos:
@@ -137,6 +146,7 @@ def escribir_csv(ruta, filas, columnas):
 
 def informe(validas, rechazadas, plazos):
     """Devuelve el texto del informe."""
+    # El resumen por curso cuenta únicamente las inscripciones válidas.
     por_curso = {}
     for fila in validas:
         por_curso[fila["curso"]] = por_curso.get(fila["curso"], 0) + 1
@@ -161,6 +171,7 @@ def informe(validas, rechazadas, plazos):
 
 def cargar_plazos(ruta):
     """Carga el diccionario {codigo_curso: fecha_limite_iso} desde el CSV de cursos."""
+    # El diccionario permite consultar rápidamente la fecha límite de cada curso.
     plazos = {}
     for curso in leer_csv(ruta):
         codigo = normalizar_curso(curso["codigo"])
@@ -175,10 +186,12 @@ def cargar_plazos(ruta):
 
 def main():
     """Ejecuta la limpieza de inscripciones y genera los archivos de salida."""
+    # Flujo principal: cargar datos -> procesar -> guardar CSV e informe.
     plazos = cargar_plazos(DATOS / "m2u1_cursos.csv")
     filas = leer_csv(DATOS / "m2u1_inscripciones.csv")
 
     validas, rechazadas = procesar(filas, plazos)
+    # Se crea la carpeta de resultados si todavía no existe.
     SALIDAS.mkdir(parents=True, exist_ok=True)
     escribir_csv(SALIDAS / "m2u2_inscripciones-validas_v01.csv",
                  validas, ["fecha", "nombre", "correo", "curso"])
@@ -189,5 +202,8 @@ def main():
     print(texto)
 
 
+docs: comentar script de limpieza de inscripciones
+
+# Evita ejecutar el proceso si este archivo se importa como módulo.
 if __name__ == "__main__":
     main()
